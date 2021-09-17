@@ -10,7 +10,7 @@ After importing the module, we updated App.js to include the barcode scanner. Ba
   3) The user will have the option to scan another barcode if needed 
   
 The second step of our design process was to create a Gmail login page using the Google module found at: https://docs.expo.dev/versions/latest/sdk/google/. 
-After importing the module, we updated App.js to include the login page. Gmail login feautres include:
+After importing the module, we updated App.js to include the login page. Gmail login features include:
 
   1) Clicking on the link will open up a browser within the app
   
@@ -19,10 +19,9 @@ After importing the module, we updated App.js to include the login page. Gmail l
   3) The user will then be taken to the barcode if the Gmail is correct 
   
   
-Next was the call to the FDC API. This was strapped to the barcode scanner module, eliminating extra steps for the user to access the targeted information.
-For testing purposes, the entire data from the API was printed to the console. For sending to the database (and subsequently the REST API), we selected 
-bits of information.
+Next was the call to the FDC API. This was strapped to the barcode scanner module, eliminating extra steps for the user to access the targeted information. For testing purposes, the entire data from the API was printed to the console. For sending to the database (and subsequently the REST API), we selected specific pieces of information. 
   
+For showing the profile, we elected for a very barebones approach. The screen simply displays the most recent food scanned, along with the calorie total. We adopted this simplicity for the sake of the user, allowing them to best focus on the most relevant data.
 
 Additionally, we added several screens to allow for users to better navigate the app. The general flow is as follows -
 
@@ -30,7 +29,7 @@ Additionally, we added several screens to allow for users to better navigate the
   2) Dashboard
   3) Barcode Scanner / Profile 
   
- Screenshots of this flow are shown in the README.md
+ Screenshots of this flow are shown in the Wiki under "Using the app (with Screenshots)."
   
  Works Cited 
  
