@@ -18,6 +18,6 @@ Issues with the current version of the application:
 
 1) The serving size is undefined 
 
-
-************For installation instructions, please refer to the README.md************
+___________________________________________________________________
+**For installation instructions, please refer to the README.md**
 
