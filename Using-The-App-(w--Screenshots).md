@@ -21,4 +21,4 @@ From here, the user will be prompted to tap to scan again, or return to the main
 
 This will put the user back at the main menu. From here, the user can either sign out or proceed to their profile. Within their profile is their total calories for the session, as well as the most recent food scanned.
 
-
+<img src="https://user-images.githubusercontent.com/55998466/133838294-13af4bfc-1e46-4152-84db-9df70fa249c9.jpg" width="200">
