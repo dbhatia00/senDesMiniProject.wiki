@@ -18,3 +18,7 @@ From the main menu, the user can proceed to the barcode scanner module. Upon pre
 From here, the user will be prompted to tap to scan again, or return to the main menu via the back button in the top left corner of the screen.
 
 <img src="https://user-images.githubusercontent.com/55998466/133652985-f5b6cf3f-0152-40fd-9e51-ef7b589234c3.png" width="200">
+
+This will put the user back at the main menu. From here, the user can either sign out or proceed to their profile. Within their profile is their total calories for the session, as well as the most recent food scanned.
+
+
