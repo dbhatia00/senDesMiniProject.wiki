@@ -1,4 +1,3 @@
-## Using the App
 
 When running correctly, the app will begin in the login screen as shown below. 
 
